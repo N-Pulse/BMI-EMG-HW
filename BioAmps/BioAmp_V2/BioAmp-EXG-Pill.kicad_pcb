@@ -223,19 +223,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b40dfcb3-c0b5-461a-bea7-80bbf55aadc2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/074ff132-0ce6-4106-a40b-34aabe70c78f")
 		(sheetname "/")
@@ -684,19 +671,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cf5155de-842c-4006-abec-6f215390fcda")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006035daa0")
 		(sheetname "/")
@@ -851,19 +825,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "140e4437-7465-4576-af1b-d9e9198fbe27")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2ec6080d-bbe9-48ec-a72a-aed3df1498a5")
 			(effects
 				(font
 					(size 1 1)
@@ -1200,19 +1161,6 @@
 				)
 			)
 		)
-		(property "Recieved" "NA"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dd6ed192-aed6-4b1c-9359-35450ddae7e6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/e2f62e8f-0abe-4884-9080-8e5eeb648546")
 		(sheetname "/")
@@ -1341,19 +1289,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "30fe2a1f-b134-4686-a5b0-afc4b99be3e4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9dcc0f84-19a1-4014-8b83-b595f937662d")
 			(effects
 				(font
 					(size 1 1)
@@ -1560,19 +1495,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0fb0fa12-8393-46f2-8b6d-7f77df3afb9f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006017c191")
 		(sheetname "/")
@@ -1738,19 +1660,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "73f4ea62-5302-496c-a5f6-3af32961a3f6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb662871-1338-4c59-943e-7aaad4cf9d63")
 			(effects
 				(font
 					(size 1 1)
@@ -2214,19 +2123,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "90e148ee-c1bc-41c0-8b30-fbf1759d800a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-000060122971")
 		(sheetname "/")
@@ -2392,19 +2288,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a90068a3-b561-4013-8311-4013c9b26b46")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "473db8ec-8886-46c2-9dfa-928e55d41d5a")
 			(effects
 				(font
 					(size 1 1)
@@ -2584,19 +2467,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "11e01eef-0783-4444-a917-ed6e6c42bba7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000601740c2")
 		(sheetname "/")
@@ -2762,19 +2632,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2b0d647c-9dde-40d5-828f-632dafb66914")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d17ae7f6-ea7a-4130-8a6b-dceb5935403b")
 			(effects
 				(font
 					(size 1 1)
@@ -2987,19 +2844,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4cdd4a7-e629-41b9-85f0-1910d90832b8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "N"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a4297c23-fad5-428c-aff0-9da089d5f442")
 			(effects
 				(font
 					(size 1 1)
@@ -3404,19 +3248,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1093d0df-ab21-4e41-a5f4-6918fa241b34")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000603f6543")
 		(sheetname "/")
@@ -3582,19 +3413,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5e33b7b-9689-4f0d-a3f4-976be5b07616")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b278f738-60b2-47d7-9f97-11f6b6f2059b")
 			(effects
 				(font
 					(size 1 1)
@@ -3774,19 +3592,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "573118d3-5738-40a8-9ba2-0a2730de37d9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/5f895b96-c12f-487b-b728-469145e38ee5")
 		(sheetname "/")
@@ -3952,19 +3757,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a32950f6-994a-4cef-9900-12b0b0864e52")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8c3b3884-5856-4056-8cd8-08ea71966954")
 			(effects
 				(font
 					(size 1 1)
@@ -4144,19 +3936,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "10b6a036-ac59-4ff5-9737-a7094f4db17d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-000060baf6c7")
 		(sheetname "/")
@@ -4311,19 +4090,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a62ece50-3846-4874-b126-e6e6dabccb14")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "85d48a0c-9699-4f18-ac29-5ae09beedc3a")
 			(effects
 				(font
 					(size 1 1)
@@ -4721,7 +4487,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "22K"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "ca8454e7-904c-40d9-9d5a-2d4e1cbb4311")
@@ -4766,25 +4532,12 @@
 				)
 			)
 		)
-		(property "Distributer Link" "https://www.mouser.ch/en/ProductDetail/Bourns/CRT0603-BZ-1004ELF?qs=pxDZlBjcsCiRaiGe6sfQhA%3D%3D"
+		(property "Distributer Link" "https://www.mouser.ch/en/ProductDetail/YAGEO/RC0603FR-1022KL?qs=EiqXWrxQq61e6RoATMUfKw%3D%3D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9ca2b1c3-dd25-4449-b2f7-390ef3c773ba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b7012789-230c-47da-a8c0-818fb340958b")
 			(effects
 				(font
 					(size 1 1)
@@ -4964,19 +4717,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f59c6814-e637-4c03-bb30-77fccfa20db9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006017635b")
 		(sheetname "/")
@@ -5142,19 +4882,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4bda872e-a23c-497d-bbb6-d23ce7e9d41a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0475a7ab-454f-4b77-8a97-171e02e9f1ab")
 			(effects
 				(font
 					(size 1 1)
@@ -5334,19 +5061,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "21eb3c73-8d8c-40ae-b469-02bc606feb2c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00006036797a")
 		(sheetname "/")
@@ -5461,7 +5175,7 @@
 				)
 			)
 		)
-		(property "Value" "1.8M"
+		(property "Value" "1M"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "3d30b448-ddde-4efd-94b5-8ff842c9bc9c")
@@ -5506,25 +5220,12 @@
 				)
 			)
 		)
-		(property "Distributer Link" ""
+		(property "Distributer Link" "https://www.mouser.ch/en/ProductDetail/Bourns/CRT0603-BZ-1004ELF?qs=pxDZlBjcsCiRaiGe6sfQhA%3D%3D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8844ef33-7b31-4d99-a958-37af1c6d831d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Recieved" "M"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d49491c9-d3f2-41b0-95f5-ae4ab65919a0")
 			(effects
 				(font
 					(size 1 1)
@@ -5704,19 +5405,6 @@
 				)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c780db79-ec70-4460-b6bf-70e95251305d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-000060117bdc")
 		(sheetname "/")
@@ -5887,20 +5575,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9a2a6689-cdba-45d3-91dd-4199b5f118aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "531782e5-24cb-4e03-a64e-5cb1863550fb")
 			(effects
 				(font
 					(size 1 1)
@@ -6101,26 +5775,12 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributer Link" "https://www.mouser.ch/en/ProductDetail/Vishay-Vitramon/VJ0603D100FXPAJ?qs=sGAEpiMZZMukHu%252BjC5l7YXRpNPA2ZXLp5X2kJvRGW2s%3D"
+		(property "Distributer Link" "https://www.mouser.ch/en/ProductDetail/Vishay-Vitramon/VJ0603A100JXAAP?qs=sGAEpiMZZMukHu%252BjC5l7YVIqfgEH2dnRgXM3BPbCapM%3D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "649252d4-c0e3-42ae-8a62-c0e0ca859106")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "74b993b5-b8c0-43b2-9d91-dc31f0c2b827")
 			(effects
 				(font
 					(size 1 1)
@@ -6308,20 +5968,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "6ba4285b-8bb4-41ae-adb2-5054dd2dc5eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/09df70ec-bbc5-4ca9-8772-3b78d8c8863a")
 		(sheetname "/")
@@ -6438,7 +6084,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0k"
+		(property "Value" "10k"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "68a255ae-4e2a-41a7-9db6-81eea6aa610d")
@@ -6487,20 +6133,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "N"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "545b8db0-53d1-4e74-a2cd-5c97df118314")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/2e67e68b-0eb1-4347-a2b5-9140cf3f5200")
 		(sheetname "/")
@@ -6511,7 +6143,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -6672,20 +6304,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "794bd066-31c7-4b5c-bbae-61a0dab24187")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "6d702d96-bc88-417c-9f33-7e5be39d3967")
 			(effects
 				(font
 					(size 1 1)
@@ -6900,20 +6518,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "961bba1e-2a42-4c3b-a2c3-875f7f779d7a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-000060179051")
 		(sheetname "/")
@@ -7093,20 +6697,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "46cecc1c-90b9-4cc4-bd62-44405b0b509c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/00afc23b-716c-4190-a727-7b7d5d187922")
 		(sheetname "/")
@@ -7223,7 +6813,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0k"
+		(property "Value" "10k"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "844bd662-4bff-4f47-b1cd-35df2045ff74")
@@ -7272,20 +6862,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "N"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "964601a0-b545-412b-9179-21da1042aae3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/ca528aaf-bf8e-4e52-b2b1-925bd3a9ea4d")
 		(sheetname "/")
@@ -7296,7 +6872,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -7465,20 +7041,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "06f16193-d838-40ea-bec9-27918c2765e9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/fb9ea355-f404-4730-9982-1341c2d0f52a")
 		(sheetname "/")
@@ -7595,7 +7157,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0k"
+		(property "Value" "10k"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "01eb5aee-6eee-49c5-a6ba-856fdf54dba9")
@@ -7644,20 +7206,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "N"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "2de957a3-3944-4931-9f9c-7ab18824bce9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/b4bc667e-a432-4658-b1b0-35c8f4cb87f1")
 		(sheetname "/")
@@ -7668,7 +7216,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -7829,20 +7377,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d9b57165-48a4-4ad9-acc9-244745386969")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "80829caa-15b9-4be9-8cbe-9746de56fcbc")
 			(effects
 				(font
 					(size 1 1)
@@ -8057,20 +7591,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "478d6daa-2712-4db1-9844-10b7760b0438")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/240070dd-b8f6-4feb-9f4b-1f842ebbd455")
 		(sheetname "/")
@@ -8250,20 +7770,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "d121a6cf-49f2-49a4-92a2-7581d3138fa4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/8708a2b9-3508-4395-9ffb-eb00d9b5be45")
 		(sheetname "/")
@@ -8407,7 +7913,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0k"
+		(property "Value" "10k"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "c85322ba-b0bb-4ba9-a4a7-e71f58570755")
@@ -8456,20 +7962,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "N"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "168659a6-a244-4e71-b717-ab31f238033c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/7753ecdc-b5a0-4243-bd35-2af128d95fac")
 		(sheetname "/")
@@ -8480,7 +7972,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -8649,20 +8141,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "YY"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "8a248f20-c93a-4ad5-ad09-919dfd8abf94")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/efcf9d39-c73e-40eb-9ce8-f855659ec237")
 		(sheetname "/")
@@ -8806,7 +8284,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0k"
+		(property "Value" "10k"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "b4da8552-0a37-486e-9bd6-34ed37776ee1")
@@ -8855,20 +8333,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "N"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "22f36328-e77b-4071-ab43-5906f1d793c8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/4da6f5e7-50fc-4d99-b8d6-4fb3bceffb50")
 		(sheetname "/")
@@ -8879,7 +8343,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -8985,7 +8449,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0k"
+		(property "Value" "10k"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(uuid "f9b72877-7fa6-497d-bc9c-8b812ef13036")
@@ -9034,20 +8498,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Recieved" "N"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "91260837-49b9-4101-b8f0-fe7178355363")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/ae005bbe-a618-45c6-b84f-04d06a4f1d81")
 		(sheetname "/")
@@ -9058,7 +8508,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.254724 -0.5225)
